@@ -1,0 +1,30 @@
+# Компилирани Java файлове
+*.class
+bin/
+out/
+target/
+
+# Настройки на редактора
+.vscode/
+.idea/
+*.iml
+
+# Локални настройки и пароли
+.env
+.env.*
+*.local
+secrets.properties
+
+# Временни файлове
+*.log
+*.tmp
+
+# Системни файлове
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Видеозаписи
+*.mp4
+*.avi
+*.mkv
